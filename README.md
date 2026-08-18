@@ -11,4 +11,4 @@ related potentials for release.
 
 **Interests:** neural decoding, ML, EEG.
 
-[swberg.com](https://swberg.com) · [LinkedIn](https://www.linkedin.com/in/seanwberg/)
+[swberg.com](https://swberg.com), [LinkedIn](https://www.linkedin.com/in/seanwberg/)
