@@ -1,16 +1,14 @@
-## Hi there 👋
+## Sean Berg
 
-<!--
-**seanbug/seanbug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello! I'm currently an MS student in AI Engineering - Biomedical Engineering
+at Carnegie Mellon University, PA. I was previously a Junior Specialist at
+the Silverman Translational Neuroscience Lab at UC Davis Health where I built
+neural recording systems and the Python analysis pipelines.
 
-Here are some ideas to get you started:
+**Currently:** benchmarking motor imagery decoders and finalizing analysis
+scripts for the wireless EEG + touchscreen assay and rodent event
+related potentials for release.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Interests:** neural decoding, ML, EEG.
+
+[swberg.com](https://swberg.com) · [LinkedIn](https://www.linkedin.com/in/seanwberg/)
